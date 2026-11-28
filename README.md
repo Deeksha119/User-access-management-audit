@@ -20,7 +20,6 @@ The audit simulation covered:
 - Department-to-system access alignment
 - Employee onboarding and offboarding
 - Access approval evidence
-- Periodic user access reviews
 
 ## 3. Tools Used
 
